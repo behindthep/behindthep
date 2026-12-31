@@ -3,7 +3,7 @@
 **Software Engineer at Banking Sector**:
   * Operating and administrating core banking system (ABS CFT).
 
-Currently learning backend development in Go.
+Currently learning ..
 
 ---
 
