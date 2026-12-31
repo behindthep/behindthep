@@ -1,4 +1,4 @@
-### Hi, I'm Alexey
+### Hello, I'm Alexey
 
 **Software Engineer at Banking Sector**:
   * Operating and administrating core banking system (ABS CFT).
